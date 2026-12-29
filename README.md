@@ -104,4 +104,4 @@ Unsloth patches the model's attention and MLP layers with optimized Triton kerne
 
 ## Hardware
 
-Tested on AWS `g6.2xlarge` (NVIDIA L4, 24GB VRAM). An A10G or better is sufficient.
+Tested on AWS `g6.2xlarge` (NVIDIA L4, 24GB VRAM)
