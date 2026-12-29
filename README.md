@@ -14,11 +14,10 @@ Training uses [Unsloth](https://github.com/unslothai/unsloth) for 2-5x faster QL
 
 | Metric | Value |
 |--------|-------|
-| Exact Match Accuracy | — |
-| Execution Accuracy | — |
-| Valid SQL Rate | — |
-| Training Time | — |
-| Training Cost | — |
+| Exact Match Accuracy | 75% |
+| Execution Accuracy | 89% |
+| Valid SQL Rate | 98% |
+| Training Time | 2.2h |
 
 ## Architecture
 
